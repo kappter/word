@@ -1,0 +1,2570 @@
+{
+  "version": 1,
+  "parts": [
+    {
+      "id": "p:anti",
+      "term": "anti",
+      "kind": "prefix",
+      "gloss": "against, opposing"
+    },
+    {
+      "id": "p:auto",
+      "term": "auto",
+      "kind": "prefix",
+      "gloss": "self, by itself"
+    },
+    {
+      "id": "p:bi",
+      "term": "bi",
+      "kind": "prefix",
+      "gloss": "two"
+    },
+    {
+      "id": "p:circum",
+      "term": "circum",
+      "kind": "prefix",
+      "gloss": "around"
+    },
+    {
+      "id": "p:co",
+      "term": "co",
+      "kind": "prefix",
+      "gloss": "together, jointly"
+    },
+    {
+      "id": "p:contra",
+      "term": "contra",
+      "kind": "prefix",
+      "gloss": "against"
+    },
+    {
+      "id": "p:de",
+      "term": "de",
+      "kind": "prefix",
+      "gloss": "remove, reverse, or reduce"
+    },
+    {
+      "id": "p:dis",
+      "term": "dis",
+      "kind": "prefix",
+      "gloss": "apart, not, or reverse"
+    },
+    {
+      "id": "p:en",
+      "term": "en",
+      "kind": "prefix",
+      "gloss": "cause to be or put into"
+    },
+    {
+      "id": "p:ex",
+      "term": "ex",
+      "kind": "prefix",
+      "gloss": "out of, former"
+    },
+    {
+      "id": "p:extra",
+      "term": "extra",
+      "kind": "prefix",
+      "gloss": "outside, beyond"
+    },
+    {
+      "id": "p:fore",
+      "term": "fore",
+      "kind": "prefix",
+      "gloss": "before"
+    },
+    {
+      "id": "p:hyper",
+      "term": "hyper",
+      "kind": "prefix",
+      "gloss": "excessive, above"
+    },
+    {
+      "id": "p:hypo",
+      "term": "hypo",
+      "kind": "prefix",
+      "gloss": "below, deficient"
+    },
+    {
+      "id": "p:in",
+      "term": "in",
+      "kind": "prefix",
+      "gloss": "in, into, or not (different senses)"
+    },
+    {
+      "id": "p:inter",
+      "term": "inter",
+      "kind": "prefix",
+      "gloss": "between, among"
+    },
+    {
+      "id": "p:intra",
+      "term": "intra",
+      "kind": "prefix",
+      "gloss": "within"
+    },
+    {
+      "id": "p:mis",
+      "term": "mis",
+      "kind": "prefix",
+      "gloss": "wrongly"
+    },
+    {
+      "id": "p:mono",
+      "term": "mono",
+      "kind": "prefix",
+      "gloss": "one"
+    },
+    {
+      "id": "p:multi",
+      "term": "multi",
+      "kind": "prefix",
+      "gloss": "many"
+    },
+    {
+      "id": "p:non",
+      "term": "non",
+      "kind": "prefix",
+      "gloss": "not"
+    },
+    {
+      "id": "p:over",
+      "term": "over",
+      "kind": "prefix",
+      "gloss": "above, too much"
+    },
+    {
+      "id": "p:post",
+      "term": "post",
+      "kind": "prefix",
+      "gloss": "after"
+    },
+    {
+      "id": "p:pre",
+      "term": "pre",
+      "kind": "prefix",
+      "gloss": "before"
+    },
+    {
+      "id": "p:pro",
+      "term": "pro",
+      "kind": "prefix",
+      "gloss": "forward, in favor of"
+    },
+    {
+      "id": "p:re",
+      "term": "re",
+      "kind": "prefix",
+      "gloss": "again, back"
+    },
+    {
+      "id": "p:retro",
+      "term": "retro",
+      "kind": "prefix",
+      "gloss": "backward, in retrospect"
+    },
+    {
+      "id": "p:semi",
+      "term": "semi",
+      "kind": "prefix",
+      "gloss": "half, partly"
+    },
+    {
+      "id": "p:sub",
+      "term": "sub",
+      "kind": "prefix",
+      "gloss": "under, below"
+    },
+    {
+      "id": "p:super",
+      "term": "super",
+      "kind": "prefix",
+      "gloss": "above, beyond"
+    },
+    {
+      "id": "p:trans",
+      "term": "trans",
+      "kind": "prefix",
+      "gloss": "across, through"
+    },
+    {
+      "id": "p:tri",
+      "term": "tri",
+      "kind": "prefix",
+      "gloss": "three"
+    },
+    {
+      "id": "p:un",
+      "term": "un",
+      "kind": "prefix",
+      "gloss": "not, reverse"
+    },
+    {
+      "id": "p:under",
+      "term": "under",
+      "kind": "prefix",
+      "gloss": "below, insufficiently"
+    },
+    {
+      "id": "p:ultra",
+      "term": "ultra",
+      "kind": "prefix",
+      "gloss": "beyond, extreme"
+    },
+    {
+      "id": "r:act",
+      "term": "act",
+      "kind": "root / base",
+      "gloss": "do, action"
+    },
+    {
+      "id": "r:aud",
+      "term": "aud",
+      "kind": "root / base",
+      "gloss": "hear"
+    },
+    {
+      "id": "r:belief",
+      "term": "belief",
+      "kind": "root / base",
+      "gloss": "something held to be true"
+    },
+    {
+      "id": "r:build",
+      "term": "build",
+      "kind": "root / base",
+      "gloss": "construct"
+    },
+    {
+      "id": "r:care",
+      "term": "care",
+      "kind": "root / base",
+      "gloss": "attention, concern"
+    },
+    {
+      "id": "r:cent",
+      "term": "cent",
+      "kind": "root / base",
+      "gloss": "hundred"
+    },
+    {
+      "id": "r:clear",
+      "term": "clear",
+      "kind": "root / base",
+      "gloss": "free from obstruction"
+    },
+    {
+      "id": "r:connect",
+      "term": "connect",
+      "kind": "root / base",
+      "gloss": "join"
+    },
+    {
+      "id": "r:continent",
+      "term": "continent",
+      "kind": "root / base",
+      "gloss": "large landmass"
+    },
+    {
+      "id": "r:create",
+      "term": "create",
+      "kind": "root / base",
+      "gloss": "make"
+    },
+    {
+      "id": "r:cycle",
+      "term": "cycle",
+      "kind": "root / base",
+      "gloss": "circle, recurring sequence"
+    },
+    {
+      "id": "r:day",
+      "term": "day",
+      "kind": "root / base",
+      "gloss": "period of daylight"
+    },
+    {
+      "id": "r:dict",
+      "term": "dict",
+      "kind": "root / base",
+      "gloss": "say, speak"
+    },
+    {
+      "id": "r:direct",
+      "term": "direct",
+      "kind": "root / base",
+      "gloss": "guide, straight"
+    },
+    {
+      "id": "r:duce",
+      "term": "duce",
+      "kind": "root / base",
+      "gloss": "lead"
+    },
+    {
+      "id": "r:duct",
+      "term": "duct",
+      "kind": "root / base",
+      "gloss": "lead, carry"
+    },
+    {
+      "id": "r:educate",
+      "term": "educate",
+      "kind": "root / base",
+      "gloss": "teach, develop"
+    },
+    {
+      "id": "r:equal",
+      "term": "equal",
+      "kind": "root / base",
+      "gloss": "same in value"
+    },
+    {
+      "id": "r:form",
+      "term": "form",
+      "kind": "root / base",
+      "gloss": "shape"
+    },
+    {
+      "id": "r:fract",
+      "term": "fract",
+      "kind": "root / base",
+      "gloss": "break"
+    },
+    {
+      "id": "r:free",
+      "term": "free",
+      "kind": "root / base",
+      "gloss": "not constrained"
+    },
+    {
+      "id": "r:friend",
+      "term": "friend",
+      "kind": "root / base",
+      "gloss": "trusted companion"
+    },
+    {
+      "id": "r:govern",
+      "term": "govern",
+      "kind": "root / base",
+      "gloss": "rule, direct"
+    },
+    {
+      "id": "r:grade",
+      "term": "grade",
+      "kind": "root / base",
+      "gloss": "step, level"
+    },
+    {
+      "id": "r:great",
+      "term": "great",
+      "kind": "root / base",
+      "gloss": "large, excellent"
+    },
+    {
+      "id": "r:ground",
+      "term": "ground",
+      "kind": "root / base",
+      "gloss": "earth, foundation"
+    },
+    {
+      "id": "r:guide",
+      "term": "guide",
+      "kind": "root / base",
+      "gloss": "lead"
+    },
+    {
+      "id": "r:heat",
+      "term": "heat",
+      "kind": "root / base",
+      "gloss": "warmth"
+    },
+    {
+      "id": "r:help",
+      "term": "help",
+      "kind": "root / base",
+      "gloss": "assist"
+    },
+    {
+      "id": "r:hope",
+      "term": "hope",
+      "kind": "root / base",
+      "gloss": "expect, desire"
+    },
+    {
+      "id": "r:light",
+      "term": "light",
+      "kind": "root / base",
+      "gloss": "illumination"
+    },
+    {
+      "id": "r:marine",
+      "term": "marine",
+      "kind": "root / base",
+      "gloss": "of the sea"
+    },
+    {
+      "id": "r:market",
+      "term": "market",
+      "kind": "root / base",
+      "gloss": "trade, place of exchange"
+    },
+    {
+      "id": "r:measure",
+      "term": "measure",
+      "kind": "root / base",
+      "gloss": "determine quantity"
+    },
+    {
+      "id": "r:migrate",
+      "term": "migrate",
+      "kind": "root / base",
+      "gloss": "move to another region"
+    },
+    {
+      "id": "r:move",
+      "term": "move",
+      "kind": "root / base",
+      "gloss": "change position"
+    },
+    {
+      "id": "r:nation",
+      "term": "nation",
+      "kind": "root / base",
+      "gloss": "country, people"
+    },
+    {
+      "id": "r:natural",
+      "term": "natural",
+      "kind": "root / base",
+      "gloss": "of nature"
+    },
+    {
+      "id": "r:navigate",
+      "term": "navigate",
+      "kind": "root / base",
+      "gloss": "direct a course"
+    },
+    {
+      "id": "r:night",
+      "term": "night",
+      "kind": "root / base",
+      "gloss": "dark period"
+    },
+    {
+      "id": "r:observe",
+      "term": "observe",
+      "kind": "root / base",
+      "gloss": "watch, notice"
+    },
+    {
+      "id": "r:operate",
+      "term": "operate",
+      "kind": "root / base",
+      "gloss": "work, perform"
+    },
+    {
+      "id": "r:part",
+      "term": "part",
+      "kind": "root / base",
+      "gloss": "piece, division"
+    },
+    {
+      "id": "r:path",
+      "term": "path",
+      "kind": "root / base",
+      "gloss": "route"
+    },
+    {
+      "id": "r:point",
+      "term": "point",
+      "kind": "root / base",
+      "gloss": "a position or tip"
+    },
+    {
+      "id": "r:port",
+      "term": "port",
+      "kind": "root / base",
+      "gloss": "carry"
+    },
+    {
+      "id": "r:press",
+      "term": "press",
+      "kind": "root / base",
+      "gloss": "push"
+    },
+    {
+      "id": "r:print",
+      "term": "print",
+      "kind": "root / base",
+      "gloss": "make a printed mark"
+    },
+    {
+      "id": "r:read",
+      "term": "read",
+      "kind": "root / base",
+      "gloss": "interpret written language"
+    },
+    {
+      "id": "r:reflect",
+      "term": "reflect",
+      "kind": "root / base",
+      "gloss": "turn or throw back"
+    },
+    {
+      "id": "r:respect",
+      "term": "respect",
+      "kind": "root / base",
+      "gloss": "regard"
+    },
+    {
+      "id": "r:root",
+      "term": "root",
+      "kind": "root / base",
+      "gloss": "origin, foundational part"
+    },
+    {
+      "id": "r:scope",
+      "term": "scope",
+      "kind": "root / base",
+      "gloss": "range, instrument for viewing"
+    },
+    {
+      "id": "r:scribe",
+      "term": "scribe",
+      "kind": "root / base",
+      "gloss": "write"
+    },
+    {
+      "id": "r:script",
+      "term": "script",
+      "kind": "root / base",
+      "gloss": "write, written"
+    },
+    {
+      "id": "r:sense",
+      "term": "sense",
+      "kind": "root / base",
+      "gloss": "feel, perceive"
+    },
+    {
+      "id": "r:sign",
+      "term": "sign",
+      "kind": "root / base",
+      "gloss": "mark, symbol"
+    },
+    {
+      "id": "r:social",
+      "term": "social",
+      "kind": "root / base",
+      "gloss": "relating to society"
+    },
+    {
+      "id": "r:sound",
+      "term": "sound",
+      "kind": "root / base",
+      "gloss": "audible vibration"
+    },
+    {
+      "id": "r:spect",
+      "term": "spect",
+      "kind": "root / base",
+      "gloss": "look"
+    },
+    {
+      "id": "r:stand",
+      "term": "stand",
+      "kind": "root / base",
+      "gloss": "remain upright"
+    },
+    {
+      "id": "r:struct",
+      "term": "struct",
+      "kind": "root / base",
+      "gloss": "build"
+    },
+    {
+      "id": "r:talk",
+      "term": "talk",
+      "kind": "root / base",
+      "gloss": "speak"
+    },
+    {
+      "id": "r:teach",
+      "term": "teach",
+      "kind": "root / base",
+      "gloss": "instruct"
+    },
+    {
+      "id": "r:tract",
+      "term": "tract",
+      "kind": "root / base",
+      "gloss": "draw, pull"
+    },
+    {
+      "id": "r:train",
+      "term": "train",
+      "kind": "root / base",
+      "gloss": "prepare, practice"
+    },
+    {
+      "id": "r:trust",
+      "term": "trust",
+      "kind": "root / base",
+      "gloss": "confidence, reliance"
+    },
+    {
+      "id": "r:use",
+      "term": "use",
+      "kind": "root / base",
+      "gloss": "employ"
+    },
+    {
+      "id": "r:verbal",
+      "term": "verbal",
+      "kind": "root / base",
+      "gloss": "of words"
+    },
+    {
+      "id": "r:view",
+      "term": "view",
+      "kind": "root / base",
+      "gloss": "look"
+    },
+    {
+      "id": "r:walk",
+      "term": "walk",
+      "kind": "root / base",
+      "gloss": "move on foot"
+    },
+    {
+      "id": "r:warm",
+      "term": "warm",
+      "kind": "root / base",
+      "gloss": "moderately hot"
+    },
+    {
+      "id": "r:water",
+      "term": "water",
+      "kind": "root / base",
+      "gloss": "liquid H2O"
+    },
+    {
+      "id": "r:work",
+      "term": "work",
+      "kind": "root / base",
+      "gloss": "labor, task"
+    },
+    {
+      "id": "r:write",
+      "term": "write",
+      "kind": "root / base",
+      "gloss": "form written words"
+    },
+    {
+      "id": "r:word",
+      "term": "word",
+      "kind": "root / base",
+      "gloss": "unit of language"
+    },
+    {
+      "id": "s:able",
+      "term": "able",
+      "kind": "suffix",
+      "gloss": "capable of being (adjective)"
+    },
+    {
+      "id": "s:al",
+      "term": "al",
+      "kind": "suffix",
+      "gloss": "relating to (adjective), or action (noun)"
+    },
+    {
+      "id": "s:ance",
+      "term": "ance",
+      "kind": "suffix",
+      "gloss": "state, process, or quality (noun)"
+    },
+    {
+      "id": "s:dom",
+      "term": "dom",
+      "kind": "suffix",
+      "gloss": "state, domain, realm (noun)"
+    },
+    {
+      "id": "s:ed",
+      "term": "ed",
+      "kind": "suffix",
+      "gloss": "past or completed action, or adjective"
+    },
+    {
+      "id": "s:en",
+      "term": "en",
+      "kind": "suffix",
+      "gloss": "make or become (verb)"
+    },
+    {
+      "id": "s:er",
+      "term": "er",
+      "kind": "suffix",
+      "gloss": "person or thing that does; also comparative"
+    },
+    {
+      "id": "s:ess",
+      "term": "ess",
+      "kind": "suffix",
+      "gloss": "female person or animal (noun)"
+    },
+    {
+      "id": "s:est",
+      "term": "est",
+      "kind": "suffix",
+      "gloss": "highest degree (superlative)"
+    },
+    {
+      "id": "s:ette",
+      "term": "ette",
+      "kind": "suffix",
+      "gloss": "small or imitation form (noun)"
+    },
+    {
+      "id": "s:ful",
+      "term": "ful",
+      "kind": "suffix",
+      "gloss": "full of, characterized by (adjective)"
+    },
+    {
+      "id": "s:hood",
+      "term": "hood",
+      "kind": "suffix",
+      "gloss": "state, period, or collective (noun)"
+    },
+    {
+      "id": "s:ible",
+      "term": "ible",
+      "kind": "suffix",
+      "gloss": "capable of being (adjective)"
+    },
+    {
+      "id": "s:ic",
+      "term": "ic",
+      "kind": "suffix",
+      "gloss": "relating to (adjective)"
+    },
+    {
+      "id": "s:ify",
+      "term": "ify",
+      "kind": "suffix",
+      "gloss": "make, cause to become (verb)"
+    },
+    {
+      "id": "s:ing",
+      "term": "ing",
+      "kind": "suffix",
+      "gloss": "ongoing action, activity, or participle"
+    },
+    {
+      "id": "s:ion",
+      "term": "ion",
+      "kind": "suffix",
+      "gloss": "action, result, or state (noun)"
+    },
+    {
+      "id": "s:ism",
+      "term": "ism",
+      "kind": "suffix",
+      "gloss": "belief, practice, system (noun)"
+    },
+    {
+      "id": "s:ist",
+      "term": "ist",
+      "kind": "suffix",
+      "gloss": "person associated with a practice (noun)"
+    },
+    {
+      "id": "s:ity",
+      "term": "ity",
+      "kind": "suffix",
+      "gloss": "state or quality (noun)"
+    },
+    {
+      "id": "s:ive",
+      "term": "ive",
+      "kind": "suffix",
+      "gloss": "tending to, having a quality (adjective)"
+    },
+    {
+      "id": "s:ize",
+      "term": "ize",
+      "kind": "suffix",
+      "gloss": "make, cause, or treat as (verb)"
+    },
+    {
+      "id": "s:less",
+      "term": "less",
+      "kind": "suffix",
+      "gloss": "without (adjective)"
+    },
+    {
+      "id": "s:let",
+      "term": "let",
+      "kind": "suffix",
+      "gloss": "small version (noun)"
+    },
+    {
+      "id": "s:like",
+      "term": "like",
+      "kind": "suffix",
+      "gloss": "resembling (adjective)"
+    },
+    {
+      "id": "s:ly",
+      "term": "ly",
+      "kind": "suffix",
+      "gloss": "in a manner (adverb); also adjective"
+    },
+    {
+      "id": "s:ment",
+      "term": "ment",
+      "kind": "suffix",
+      "gloss": "result, action, or state (noun)"
+    },
+    {
+      "id": "s:ness",
+      "term": "ness",
+      "kind": "suffix",
+      "gloss": "state or quality (noun)"
+    },
+    {
+      "id": "s:or",
+      "term": "or",
+      "kind": "suffix",
+      "gloss": "person or thing performing an action"
+    },
+    {
+      "id": "s:ous",
+      "term": "ous",
+      "kind": "suffix",
+      "gloss": "characterized by (adjective)"
+    },
+    {
+      "id": "s:s",
+      "term": "s",
+      "kind": "suffix",
+      "gloss": "plural or third-person singular marker"
+    },
+    {
+      "id": "s:ship",
+      "term": "ship",
+      "kind": "suffix",
+      "gloss": "state, role, relationship (noun)"
+    },
+    {
+      "id": "s:some",
+      "term": "some",
+      "kind": "suffix",
+      "gloss": "tending to, characterized by (adjective)"
+    },
+    {
+      "id": "s:ville",
+      "term": "ville",
+      "kind": "suffix",
+      "gloss": "place or imagined setting (noun)"
+    },
+    {
+      "id": "s:ward",
+      "term": "ward",
+      "kind": "suffix",
+      "gloss": "in a direction (adverb or adjective)"
+    },
+    {
+      "id": "s:wise",
+      "term": "wise",
+      "kind": "suffix",
+      "gloss": "in the manner or direction of (adverb)"
+    },
+    {
+      "id": "i:aero",
+      "term": "aero",
+      "kind": "initial combining form",
+      "gloss": "air"
+    },
+    {
+      "id": "i:anemo",
+      "term": "anemo",
+      "kind": "initial combining form",
+      "gloss": "wind"
+    },
+    {
+      "id": "i:anthropo",
+      "term": "anthropo",
+      "kind": "initial combining form",
+      "gloss": "human being"
+    },
+    {
+      "id": "i:archaeo",
+      "term": "archaeo",
+      "kind": "initial combining form",
+      "gloss": "ancient things"
+    },
+    {
+      "id": "i:astro",
+      "term": "astro",
+      "kind": "initial combining form",
+      "gloss": "star or celestial body"
+    },
+    {
+      "id": "i:auto",
+      "term": "auto",
+      "kind": "initial combining form",
+      "gloss": "self"
+    },
+    {
+      "id": "i:baro",
+      "term": "baro",
+      "kind": "initial combining form",
+      "gloss": "pressure, weight"
+    },
+    {
+      "id": "i:bio",
+      "term": "bio",
+      "kind": "initial combining form",
+      "gloss": "life"
+    },
+    {
+      "id": "i:cardio",
+      "term": "cardio",
+      "kind": "initial combining form",
+      "gloss": "heart"
+    },
+    {
+      "id": "i:cephalo",
+      "term": "cephalo",
+      "kind": "initial combining form",
+      "gloss": "head"
+    },
+    {
+      "id": "i:chrono",
+      "term": "chrono",
+      "kind": "initial combining form",
+      "gloss": "time"
+    },
+    {
+      "id": "i:cosmo",
+      "term": "cosmo",
+      "kind": "initial combining form",
+      "gloss": "universe, order"
+    },
+    {
+      "id": "i:cryo",
+      "term": "cryo",
+      "kind": "initial combining form",
+      "gloss": "cold"
+    },
+    {
+      "id": "i:dendro",
+      "term": "dendro",
+      "kind": "initial combining form",
+      "gloss": "tree"
+    },
+    {
+      "id": "i:dermato",
+      "term": "dermato",
+      "kind": "initial combining form",
+      "gloss": "skin"
+    },
+    {
+      "id": "i:eco",
+      "term": "eco",
+      "kind": "initial combining form",
+      "gloss": "environment, household"
+    },
+    {
+      "id": "i:electro",
+      "term": "electro",
+      "kind": "initial combining form",
+      "gloss": "electricity"
+    },
+    {
+      "id": "i:entomo",
+      "term": "entomo",
+      "kind": "initial combining form",
+      "gloss": "insect"
+    },
+    {
+      "id": "i:ethno",
+      "term": "ethno",
+      "kind": "initial combining form",
+      "gloss": "people, culture"
+    },
+    {
+      "id": "i:geo",
+      "term": "geo",
+      "kind": "initial combining form",
+      "gloss": "earth"
+    },
+    {
+      "id": "i:gastro",
+      "term": "gastro",
+      "kind": "initial combining form",
+      "gloss": "stomach"
+    },
+    {
+      "id": "i:glacio",
+      "term": "glacio",
+      "kind": "initial combining form",
+      "gloss": "ice"
+    },
+    {
+      "id": "i:gyro",
+      "term": "gyro",
+      "kind": "initial combining form",
+      "gloss": "turning, rotation"
+    },
+    {
+      "id": "i:helio",
+      "term": "helio",
+      "kind": "initial combining form",
+      "gloss": "sun"
+    },
+    {
+      "id": "i:hemo",
+      "term": "hemo",
+      "kind": "initial combining form",
+      "gloss": "blood"
+    },
+    {
+      "id": "i:hetero",
+      "term": "hetero",
+      "kind": "initial combining form",
+      "gloss": "other, different"
+    },
+    {
+      "id": "i:holo",
+      "term": "holo",
+      "kind": "initial combining form",
+      "gloss": "whole"
+    },
+    {
+      "id": "i:homo",
+      "term": "homo",
+      "kind": "initial combining form",
+      "gloss": "same"
+    },
+    {
+      "id": "i:hydro",
+      "term": "hydro",
+      "kind": "initial combining form",
+      "gloss": "water"
+    },
+    {
+      "id": "i:hypno",
+      "term": "hypno",
+      "kind": "initial combining form",
+      "gloss": "sleep"
+    },
+    {
+      "id": "i:ichthyo",
+      "term": "ichthyo",
+      "kind": "initial combining form",
+      "gloss": "fish"
+    },
+    {
+      "id": "i:karyo",
+      "term": "karyo",
+      "kind": "initial combining form",
+      "gloss": "nucleus"
+    },
+    {
+      "id": "i:leuko",
+      "term": "leuko",
+      "kind": "initial combining form",
+      "gloss": "white"
+    },
+    {
+      "id": "i:lexico",
+      "term": "lexico",
+      "kind": "initial combining form",
+      "gloss": "words, lexicon"
+    },
+    {
+      "id": "i:litho",
+      "term": "litho",
+      "kind": "initial combining form",
+      "gloss": "stone"
+    },
+    {
+      "id": "i:macro",
+      "term": "macro",
+      "kind": "initial combining form",
+      "gloss": "large"
+    },
+    {
+      "id": "i:micro",
+      "term": "micro",
+      "kind": "initial combining form",
+      "gloss": "small"
+    },
+    {
+      "id": "i:morpho",
+      "term": "morpho",
+      "kind": "initial combining form",
+      "gloss": "form, shape"
+    },
+    {
+      "id": "i:myco",
+      "term": "myco",
+      "kind": "initial combining form",
+      "gloss": "fungus"
+    },
+    {
+      "id": "i:nano",
+      "term": "nano",
+      "kind": "initial combining form",
+      "gloss": "very small"
+    },
+    {
+      "id": "i:neuro",
+      "term": "neuro",
+      "kind": "initial combining form",
+      "gloss": "nerves, nervous system"
+    },
+    {
+      "id": "i:nephro",
+      "term": "nephro",
+      "kind": "initial combining form",
+      "gloss": "kidney"
+    },
+    {
+      "id": "i:nocti",
+      "term": "nocti",
+      "kind": "initial combining form",
+      "gloss": "night"
+    },
+    {
+      "id": "i:onto",
+      "term": "onto",
+      "kind": "initial combining form",
+      "gloss": "being"
+    },
+    {
+      "id": "i:ophthalmo",
+      "term": "ophthalmo",
+      "kind": "initial combining form",
+      "gloss": "eye"
+    },
+    {
+      "id": "i:ornitho",
+      "term": "ornitho",
+      "kind": "initial combining form",
+      "gloss": "bird"
+    },
+    {
+      "id": "i:osteo",
+      "term": "osteo",
+      "kind": "initial combining form",
+      "gloss": "bone"
+    },
+    {
+      "id": "i:paleo",
+      "term": "paleo",
+      "kind": "initial combining form",
+      "gloss": "ancient"
+    },
+    {
+      "id": "i:patho",
+      "term": "patho",
+      "kind": "initial combining form",
+      "gloss": "disease"
+    },
+    {
+      "id": "i:ped",
+      "term": "ped",
+      "kind": "initial combining form",
+      "gloss": "foot or child (different roots)"
+    },
+    {
+      "id": "i:phono",
+      "term": "phono",
+      "kind": "initial combining form",
+      "gloss": "sound"
+    },
+    {
+      "id": "i:photo",
+      "term": "photo",
+      "kind": "initial combining form",
+      "gloss": "light"
+    },
+    {
+      "id": "i:phyto",
+      "term": "phyto",
+      "kind": "initial combining form",
+      "gloss": "plant"
+    },
+    {
+      "id": "i:psycho",
+      "term": "psycho",
+      "kind": "initial combining form",
+      "gloss": "mind"
+    },
+    {
+      "id": "i:radio",
+      "term": "radio",
+      "kind": "initial combining form",
+      "gloss": "radiant energy, radio waves"
+    },
+    {
+      "id": "i:rhino",
+      "term": "rhino",
+      "kind": "initial combining form",
+      "gloss": "nose"
+    },
+    {
+      "id": "i:seismo",
+      "term": "seismo",
+      "kind": "initial combining form",
+      "gloss": "earthquake"
+    },
+    {
+      "id": "i:socio",
+      "term": "socio",
+      "kind": "initial combining form",
+      "gloss": "society"
+    },
+    {
+      "id": "i:spectro",
+      "term": "spectro",
+      "kind": "initial combining form",
+      "gloss": "spectrum"
+    },
+    {
+      "id": "i:stereo",
+      "term": "stereo",
+      "kind": "initial combining form",
+      "gloss": "solid, three dimensional"
+    },
+    {
+      "id": "i:tele",
+      "term": "tele",
+      "kind": "initial combining form",
+      "gloss": "far, at a distance"
+    },
+    {
+      "id": "i:thermo",
+      "term": "thermo",
+      "kind": "initial combining form",
+      "gloss": "heat"
+    },
+    {
+      "id": "i:topo",
+      "term": "topo",
+      "kind": "initial combining form",
+      "gloss": "place, surface"
+    },
+    {
+      "id": "i:toxico",
+      "term": "toxico",
+      "kind": "initial combining form",
+      "gloss": "poison"
+    },
+    {
+      "id": "i:uro",
+      "term": "uro",
+      "kind": "initial combining form",
+      "gloss": "urine, urinary system"
+    },
+    {
+      "id": "i:xeno",
+      "term": "xeno",
+      "kind": "initial combining form",
+      "gloss": "foreign, strange"
+    },
+    {
+      "id": "i:zoo",
+      "term": "zoo",
+      "kind": "initial combining form",
+      "gloss": "animal"
+    },
+    {
+      "id": "f:algia",
+      "term": "algia",
+      "kind": "final combining form",
+      "gloss": "pain"
+    },
+    {
+      "id": "f:archy",
+      "term": "archy",
+      "kind": "final combining form",
+      "gloss": "rule or government"
+    },
+    {
+      "id": "f:cracy",
+      "term": "cracy",
+      "kind": "final combining form",
+      "gloss": "rule, government"
+    },
+    {
+      "id": "f:ectomy",
+      "term": "ectomy",
+      "kind": "final combining form",
+      "gloss": "surgical removal"
+    },
+    {
+      "id": "f:gen",
+      "term": "gen",
+      "kind": "final combining form",
+      "gloss": "producer or origin"
+    },
+    {
+      "id": "f:gram",
+      "term": "gram",
+      "kind": "final combining form",
+      "gloss": "something written or recorded"
+    },
+    {
+      "id": "f:graph",
+      "term": "graph",
+      "kind": "final combining form",
+      "gloss": "instrument for recording, recorded representation"
+    },
+    {
+      "id": "f:graphy",
+      "term": "graphy",
+      "kind": "final combining form",
+      "gloss": "writing, recording, description"
+    },
+    {
+      "id": "f:logy",
+      "term": "logy",
+      "kind": "final combining form",
+      "gloss": "study, science, discourse"
+    },
+    {
+      "id": "f:mania",
+      "term": "mania",
+      "kind": "final combining form",
+      "gloss": "excessive enthusiasm or preoccupation"
+    },
+    {
+      "id": "f:meter",
+      "term": "meter",
+      "kind": "final combining form",
+      "gloss": "measuring instrument"
+    },
+    {
+      "id": "f:metry",
+      "term": "metry",
+      "kind": "final combining form",
+      "gloss": "measurement"
+    },
+    {
+      "id": "f:morph",
+      "term": "morph",
+      "kind": "final combining form",
+      "gloss": "form"
+    },
+    {
+      "id": "f:morphic",
+      "term": "morphic",
+      "kind": "final combining form",
+      "gloss": "having a specified form"
+    },
+    {
+      "id": "f:naut",
+      "term": "naut",
+      "kind": "final combining form",
+      "gloss": "traveler, sailor"
+    },
+    {
+      "id": "f:nomy",
+      "term": "nomy",
+      "kind": "final combining form",
+      "gloss": "system of knowledge or laws"
+    },
+    {
+      "id": "f:oid",
+      "term": "oid",
+      "kind": "final combining form",
+      "gloss": "resembling"
+    },
+    {
+      "id": "f:path",
+      "term": "path",
+      "kind": "final combining form",
+      "gloss": "person with specified disorder or feeling"
+    },
+    {
+      "id": "f:pathy",
+      "term": "pathy",
+      "kind": "final combining form",
+      "gloss": "disease, feeling, treatment"
+    },
+    {
+      "id": "f:phage",
+      "term": "phage",
+      "kind": "final combining form",
+      "gloss": "eater"
+    },
+    {
+      "id": "f:phile",
+      "term": "phile",
+      "kind": "final combining form",
+      "gloss": "lover, enthusiast"
+    },
+    {
+      "id": "f:philia",
+      "term": "philia",
+      "kind": "final combining form",
+      "gloss": "affinity, attraction"
+    },
+    {
+      "id": "f:phobia",
+      "term": "phobia",
+      "kind": "final combining form",
+      "gloss": "fear or aversion"
+    },
+    {
+      "id": "f:phone",
+      "term": "phone",
+      "kind": "final combining form",
+      "gloss": "sound or instrument for sound"
+    },
+    {
+      "id": "f:phony",
+      "term": "phony",
+      "kind": "final combining form",
+      "gloss": "sound, voice, transmission of sound"
+    },
+    {
+      "id": "f:plasty",
+      "term": "plasty",
+      "kind": "final combining form",
+      "gloss": "surgical repair"
+    },
+    {
+      "id": "f:scope",
+      "term": "scope",
+      "kind": "final combining form",
+      "gloss": "viewing instrument"
+    },
+    {
+      "id": "f:scopy",
+      "term": "scopy",
+      "kind": "final combining form",
+      "gloss": "visual examination"
+    },
+    {
+      "id": "f:sophy",
+      "term": "sophy",
+      "kind": "final combining form",
+      "gloss": "wisdom, knowledge"
+    },
+    {
+      "id": "f:static",
+      "term": "static",
+      "kind": "final combining form",
+      "gloss": "standing, stationary"
+    },
+    {
+      "id": "f:therapy",
+      "term": "therapy",
+      "kind": "final combining form",
+      "gloss": "treatment"
+    },
+    {
+      "id": "f:therm",
+      "term": "therm",
+      "kind": "final combining form",
+      "gloss": "heat, temperature"
+    },
+    {
+      "id": "f:tomy",
+      "term": "tomy",
+      "kind": "final combining form",
+      "gloss": "cutting, incision"
+    },
+    {
+      "id": "f:trophy",
+      "term": "trophy",
+      "kind": "final combining form",
+      "gloss": "nourishment, development"
+    },
+    {
+      "id": "r:warn",
+      "term": "warn",
+      "kind": "root / base",
+      "gloss": "give notice of danger"
+    },
+    {
+      "id": "r:final",
+      "term": "final",
+      "kind": "root / base",
+      "gloss": "last or concluding"
+    },
+    {
+      "id": "r:vis",
+      "term": "vis",
+      "kind": "root / base",
+      "gloss": "see"
+    },
+    {
+      "id": "r:locate",
+      "term": "locate",
+      "kind": "root / base",
+      "gloss": "find or place"
+    },
+    {
+      "id": "r:conduct",
+      "term": "conduct",
+      "kind": "root / base",
+      "gloss": "carry or transmit"
+    },
+    {
+      "id": "r:child",
+      "term": "child",
+      "kind": "root / base",
+      "gloss": "young person"
+    },
+    {
+      "id": "r:worthy",
+      "term": "worthy",
+      "kind": "root / base",
+      "gloss": "deserving"
+    },
+    {
+      "id": "r:therm",
+      "term": "therm",
+      "kind": "root / base",
+      "gloss": "heat"
+    },
+    {
+      "id": "r:dynamic",
+      "term": "dynamic",
+      "kind": "root / base",
+      "gloss": "relating to motion or force"
+    },
+    {
+      "id": "r:lucent",
+      "term": "lucent",
+      "kind": "root / base",
+      "gloss": "shining"
+    },
+    {
+      "id": "s:th",
+      "term": "th",
+      "kind": "suffix",
+      "gloss": "forms some abstract nouns (as warmth)"
+    },
+    {
+      "id": "i:peri",
+      "term": "peri",
+      "kind": "initial combining form",
+      "gloss": "around"
+    },
+    {
+      "id": "i:endo",
+      "term": "endo",
+      "kind": "initial combining form",
+      "gloss": "within"
+    },
+    {
+      "id": "i:kaleido",
+      "term": "kaleido",
+      "kind": "initial combining form",
+      "gloss": "beautiful form"
+    },
+    {
+      "id": "i:acro",
+      "term": "acro",
+      "kind": "initial combining form",
+      "gloss": "height, extremity"
+    },
+    {
+      "id": "i:biblio",
+      "term": "biblio",
+      "kind": "initial combining form",
+      "gloss": "book"
+    },
+    {
+      "id": "i:audio",
+      "term": "audio",
+      "kind": "initial combining form",
+      "gloss": "sound, hearing"
+    },
+    {
+      "id": "i:bacterio",
+      "term": "bacterio",
+      "kind": "initial combining form",
+      "gloss": "bacteria"
+    },
+    {
+      "id": "i:nephr",
+      "term": "nephr",
+      "kind": "initial combining form",
+      "gloss": "kidney"
+    },
+    {
+      "id": "f:cyte",
+      "term": "cyte",
+      "kind": "final combining form",
+      "gloss": "cell"
+    },
+    {
+      "id": "f:opsy",
+      "term": "opsy",
+      "kind": "final combining form",
+      "gloss": "viewing or examination"
+    }
+  ],
+  "rounds": [
+    {
+      "word": "transport",
+      "parts": [
+        "p:trans",
+        "r:port"
+      ],
+      "gloss": "carry people or goods from one place to another",
+      "theme": "Everyday"
+    },
+    {
+      "word": "transform",
+      "parts": [
+        "p:trans",
+        "r:form"
+      ],
+      "gloss": "change the form or character of something",
+      "theme": "Everyday"
+    },
+    {
+      "word": "preheat",
+      "parts": [
+        "p:pre",
+        "r:heat"
+      ],
+      "gloss": "heat something before using it",
+      "theme": "Everyday"
+    },
+    {
+      "word": "reconnect",
+      "parts": [
+        "p:re",
+        "r:connect"
+      ],
+      "gloss": "join again after separation",
+      "theme": "Everyday"
+    },
+    {
+      "word": "disconnect",
+      "parts": [
+        "p:dis",
+        "r:connect"
+      ],
+      "gloss": "separate or break a connection",
+      "theme": "Everyday"
+    },
+    {
+      "word": "overheat",
+      "parts": [
+        "p:over",
+        "r:heat"
+      ],
+      "gloss": "become hotter than intended",
+      "theme": "Everyday"
+    },
+    {
+      "word": "underwater",
+      "parts": [
+        "p:under",
+        "r:water"
+      ],
+      "gloss": "beneath the surface of water",
+      "theme": "Everyday"
+    },
+    {
+      "word": "forewarn",
+      "parts": [
+        "p:fore",
+        "r:warn"
+      ],
+      "gloss": "warn in advance",
+      "theme": "Everyday"
+    },
+    {
+      "word": "nonverbal",
+      "parts": [
+        "p:non",
+        "r:verbal"
+      ],
+      "gloss": "not expressed through words",
+      "theme": "Everyday"
+    },
+    {
+      "word": "antisocial",
+      "parts": [
+        "p:anti",
+        "r:social"
+      ],
+      "gloss": "opposed to social interaction or social norms",
+      "theme": "Everyday"
+    },
+    {
+      "word": "semifinal",
+      "parts": [
+        "p:semi",
+        "r:final"
+      ],
+      "gloss": "round immediately before the final",
+      "theme": "Everyday"
+    },
+    {
+      "word": "underground",
+      "parts": [
+        "p:under",
+        "r:ground"
+      ],
+      "gloss": "below ground or outside conventional public activity",
+      "theme": "Everyday"
+    },
+    {
+      "word": "rewrite",
+      "parts": [
+        "p:re",
+        "r:write"
+      ],
+      "gloss": "write something again",
+      "theme": "Everyday"
+    },
+    {
+      "word": "reread",
+      "parts": [
+        "p:re",
+        "r:read"
+      ],
+      "gloss": "read something again",
+      "theme": "Everyday"
+    },
+    {
+      "word": "misread",
+      "parts": [
+        "p:mis",
+        "r:read"
+      ],
+      "gloss": "read or interpret incorrectly",
+      "theme": "Everyday"
+    },
+    {
+      "word": "overwork",
+      "parts": [
+        "p:over",
+        "r:work"
+      ],
+      "gloss": "work excessively or make someone work too much",
+      "theme": "Everyday"
+    },
+    {
+      "word": "submarine",
+      "parts": [
+        "p:sub",
+        "r:marine"
+      ],
+      "gloss": "vessel designed to travel underwater",
+      "theme": "Everyday"
+    },
+    {
+      "word": "invisible",
+      "parts": [
+        "p:in",
+        "r:vis",
+        "s:ible"
+      ],
+      "gloss": "unable to be seen",
+      "theme": "Everyday"
+    },
+    {
+      "word": "predictable",
+      "parts": [
+        "p:pre",
+        "r:dict",
+        "s:able"
+      ],
+      "gloss": "able to be anticipated",
+      "theme": "Everyday"
+    },
+    {
+      "word": "contradict",
+      "parts": [
+        "p:contra",
+        "r:dict"
+      ],
+      "gloss": "assert the opposite of something",
+      "theme": "Everyday"
+    },
+    {
+      "word": "inspect",
+      "parts": [
+        "p:in",
+        "r:spect"
+      ],
+      "gloss": "examine closely",
+      "theme": "Everyday"
+    },
+    {
+      "word": "interconnect",
+      "parts": [
+        "p:inter",
+        "r:connect"
+      ],
+      "gloss": "link things with one another",
+      "theme": "Everyday"
+    },
+    {
+      "word": "reprint",
+      "parts": [
+        "p:re",
+        "r:print"
+      ],
+      "gloss": "print again or a newly printed copy",
+      "theme": "Everyday"
+    },
+    {
+      "word": "relocate",
+      "parts": [
+        "p:re",
+        "r:locate"
+      ],
+      "gloss": "move to a different place",
+      "theme": "Everyday"
+    },
+    {
+      "word": "semiconductor",
+      "parts": [
+        "p:semi",
+        "r:conduct",
+        "s:or"
+      ],
+      "gloss": "material with electrical conductivity between conductor and insulator",
+      "theme": "Science"
+    },
+    {
+      "word": "disrespect",
+      "parts": [
+        "p:dis",
+        "r:respect"
+      ],
+      "gloss": "lack of respect",
+      "theme": "Everyday"
+    },
+    {
+      "word": "hopeful",
+      "parts": [
+        "r:hope",
+        "s:ful"
+      ],
+      "gloss": "showing or feeling hope",
+      "theme": "Everyday"
+    },
+    {
+      "word": "hopeless",
+      "parts": [
+        "r:hope",
+        "s:less"
+      ],
+      "gloss": "without hope",
+      "theme": "Everyday"
+    },
+    {
+      "word": "careful",
+      "parts": [
+        "r:care",
+        "s:ful"
+      ],
+      "gloss": "taking care to avoid mistakes or harm",
+      "theme": "Everyday"
+    },
+    {
+      "word": "careless",
+      "parts": [
+        "r:care",
+        "s:less"
+      ],
+      "gloss": "not giving adequate attention",
+      "theme": "Everyday"
+    },
+    {
+      "word": "helpful",
+      "parts": [
+        "r:help",
+        "s:ful"
+      ],
+      "gloss": "providing assistance",
+      "theme": "Everyday"
+    },
+    {
+      "word": "helpless",
+      "parts": [
+        "r:help",
+        "s:less"
+      ],
+      "gloss": "unable to help oneself",
+      "theme": "Everyday"
+    },
+    {
+      "word": "friendship",
+      "parts": [
+        "r:friend",
+        "s:ship"
+      ],
+      "gloss": "relationship between friends",
+      "theme": "Everyday"
+    },
+    {
+      "word": "freedom",
+      "parts": [
+        "r:free",
+        "s:dom"
+      ],
+      "gloss": "condition of being free",
+      "theme": "Everyday"
+    },
+    {
+      "word": "childhood",
+      "parts": [
+        "r:child",
+        "s:hood"
+      ],
+      "gloss": "period of life as a child",
+      "theme": "Everyday"
+    },
+    {
+      "word": "trustworthy",
+      "parts": [
+        "r:trust",
+        "r:worthy"
+      ],
+      "gloss": "deserving confidence or reliance",
+      "theme": "Everyday"
+    },
+    {
+      "word": "clearly",
+      "parts": [
+        "r:clear",
+        "s:ly"
+      ],
+      "gloss": "in a clear manner",
+      "theme": "Everyday"
+    },
+    {
+      "word": "greatness",
+      "parts": [
+        "r:great",
+        "s:ness"
+      ],
+      "gloss": "quality of being great",
+      "theme": "Everyday"
+    },
+    {
+      "word": "warmth",
+      "parts": [
+        "r:warm",
+        "s:th"
+      ],
+      "gloss": "state of being warm",
+      "theme": "Everyday"
+    },
+    {
+      "word": "groundless",
+      "parts": [
+        "r:ground",
+        "s:less"
+      ],
+      "gloss": "without a sound basis",
+      "theme": "Everyday"
+    },
+    {
+      "word": "readable",
+      "parts": [
+        "r:read",
+        "s:able"
+      ],
+      "gloss": "easy or possible to read",
+      "theme": "Everyday"
+    },
+    {
+      "word": "teacher",
+      "parts": [
+        "r:teach",
+        "s:er"
+      ],
+      "gloss": "person who teaches",
+      "theme": "Everyday"
+    },
+    {
+      "word": "walker",
+      "parts": [
+        "r:walk",
+        "s:er"
+      ],
+      "gloss": "person who walks",
+      "theme": "Everyday"
+    },
+    {
+      "word": "worker",
+      "parts": [
+        "r:work",
+        "s:er"
+      ],
+      "gloss": "person who works",
+      "theme": "Everyday"
+    },
+    {
+      "word": "governance",
+      "parts": [
+        "r:govern",
+        "s:ance"
+      ],
+      "gloss": "act or system of governing",
+      "theme": "Everyday"
+    },
+    {
+      "word": "government",
+      "parts": [
+        "r:govern",
+        "s:ment"
+      ],
+      "gloss": "system or body responsible for governing",
+      "theme": "Everyday"
+    },
+    {
+      "word": "movement",
+      "parts": [
+        "r:move",
+        "s:ment"
+      ],
+      "gloss": "act or process of moving",
+      "theme": "Everyday"
+    },
+    {
+      "word": "reflection",
+      "parts": [
+        "r:reflect",
+        "s:ion"
+      ],
+      "gloss": "image or thought produced by reflecting",
+      "theme": "Everyday"
+    },
+    {
+      "word": "connection",
+      "parts": [
+        "r:connect",
+        "s:ion"
+      ],
+      "gloss": "link or relationship",
+      "theme": "Everyday"
+    },
+    {
+      "word": "microscope",
+      "parts": [
+        "i:micro",
+        "f:scope"
+      ],
+      "gloss": "instrument for viewing very small things",
+      "theme": "Science"
+    },
+    {
+      "word": "telescope",
+      "parts": [
+        "i:tele",
+        "f:scope"
+      ],
+      "gloss": "instrument for viewing distant objects",
+      "theme": "Astronomy"
+    },
+    {
+      "word": "periscope",
+      "parts": [
+        "i:peri",
+        "f:scope"
+      ],
+      "gloss": "instrument for viewing over an obstacle",
+      "theme": "Science"
+    },
+    {
+      "word": "endoscope",
+      "parts": [
+        "i:endo",
+        "f:scope"
+      ],
+      "gloss": "instrument for viewing inside the body",
+      "theme": "Science"
+    },
+    {
+      "word": "kaleidoscope",
+      "parts": [
+        "i:kaleido",
+        "f:scope"
+      ],
+      "gloss": "optical tube producing changing symmetrical patterns",
+      "theme": "Science"
+    },
+    {
+      "word": "geology",
+      "parts": [
+        "i:geo",
+        "f:logy"
+      ],
+      "gloss": "study of the Earth and its materials and history",
+      "theme": "Science"
+    },
+    {
+      "word": "hydrology",
+      "parts": [
+        "i:hydro",
+        "f:logy"
+      ],
+      "gloss": "study of water and its movement",
+      "theme": "Science"
+    },
+    {
+      "word": "biology",
+      "parts": [
+        "i:bio",
+        "f:logy"
+      ],
+      "gloss": "study of living organisms",
+      "theme": "Science"
+    },
+    {
+      "word": "zoology",
+      "parts": [
+        "i:zoo",
+        "f:logy"
+      ],
+      "gloss": "study of animals",
+      "theme": "Science"
+    },
+    {
+      "word": "cardiology",
+      "parts": [
+        "i:cardio",
+        "f:logy"
+      ],
+      "gloss": "branch of medicine concerned with the heart",
+      "theme": "Science"
+    },
+    {
+      "word": "neurology",
+      "parts": [
+        "i:neuro",
+        "f:logy"
+      ],
+      "gloss": "branch of medicine concerned with the nervous system",
+      "theme": "Science"
+    },
+    {
+      "word": "dermatology",
+      "parts": [
+        "i:dermato",
+        "f:logy"
+      ],
+      "gloss": "study and treatment of skin",
+      "theme": "Science"
+    },
+    {
+      "word": "ornithology",
+      "parts": [
+        "i:ornitho",
+        "f:logy"
+      ],
+      "gloss": "study of birds",
+      "theme": "Science"
+    },
+    {
+      "word": "entomology",
+      "parts": [
+        "i:entomo",
+        "f:logy"
+      ],
+      "gloss": "study of insects",
+      "theme": "Science"
+    },
+    {
+      "word": "mycology",
+      "parts": [
+        "i:myco",
+        "f:logy"
+      ],
+      "gloss": "study of fungi",
+      "theme": "Science"
+    },
+    {
+      "word": "anthropology",
+      "parts": [
+        "i:anthropo",
+        "f:logy"
+      ],
+      "gloss": "study of humans and human societies",
+      "theme": "Science"
+    },
+    {
+      "word": "urology",
+      "parts": [
+        "i:uro",
+        "f:logy"
+      ],
+      "gloss": "medical specialty concerned with urinary organs",
+      "theme": "Science"
+    },
+    {
+      "word": "toxicology",
+      "parts": [
+        "i:toxico",
+        "f:logy"
+      ],
+      "gloss": "study of poisons and their effects",
+      "theme": "Science"
+    },
+    {
+      "word": "sociology",
+      "parts": [
+        "i:socio",
+        "f:logy"
+      ],
+      "gloss": "study of human society",
+      "theme": "Language and society"
+    },
+    {
+      "word": "psychology",
+      "parts": [
+        "i:psycho",
+        "f:logy"
+      ],
+      "gloss": "study of mind and behavior",
+      "theme": "Language and society"
+    },
+    {
+      "word": "cosmology",
+      "parts": [
+        "i:cosmo",
+        "f:logy"
+      ],
+      "gloss": "study of the universe as a whole",
+      "theme": "Astronomy"
+    },
+    {
+      "word": "astronomy",
+      "parts": [
+        "i:astro",
+        "f:nomy"
+      ],
+      "gloss": "scientific study of celestial objects and the universe",
+      "theme": "Astronomy"
+    },
+    {
+      "word": "photography",
+      "parts": [
+        "i:photo",
+        "f:graphy"
+      ],
+      "gloss": "creation of images using light",
+      "theme": "Science"
+    },
+    {
+      "word": "lexicography",
+      "parts": [
+        "i:lexico",
+        "f:graphy"
+      ],
+      "gloss": "practice of making dictionaries",
+      "theme": "Language and society"
+    },
+    {
+      "word": "topography",
+      "parts": [
+        "i:topo",
+        "f:graphy"
+      ],
+      "gloss": "description of the surface features of a place",
+      "theme": "Science"
+    },
+    {
+      "word": "ethnography",
+      "parts": [
+        "i:ethno",
+        "f:graphy"
+      ],
+      "gloss": "systematic description of a culture",
+      "theme": "Language and society"
+    },
+    {
+      "word": "holography",
+      "parts": [
+        "i:holo",
+        "f:graphy"
+      ],
+      "gloss": "technique for forming three-dimensional optical images",
+      "theme": "Science"
+    },
+    {
+      "word": "seismograph",
+      "parts": [
+        "i:seismo",
+        "f:graph"
+      ],
+      "gloss": "instrument recording ground motion",
+      "theme": "Science"
+    },
+    {
+      "word": "photograph",
+      "parts": [
+        "i:photo",
+        "f:graph"
+      ],
+      "gloss": "image made by recording light",
+      "theme": "Science"
+    },
+    {
+      "word": "phonograph",
+      "parts": [
+        "i:phono",
+        "f:graph"
+      ],
+      "gloss": "device for reproducing recorded sound",
+      "theme": "Science"
+    },
+    {
+      "word": "thermometer",
+      "parts": [
+        "i:thermo",
+        "f:meter"
+      ],
+      "gloss": "instrument for measuring temperature",
+      "theme": "Science"
+    },
+    {
+      "word": "chronometer",
+      "parts": [
+        "i:chrono",
+        "f:meter"
+      ],
+      "gloss": "precision time-measuring instrument",
+      "theme": "Science"
+    },
+    {
+      "word": "barometer",
+      "parts": [
+        "i:baro",
+        "f:meter"
+      ],
+      "gloss": "instrument for measuring atmospheric pressure",
+      "theme": "Science"
+    },
+    {
+      "word": "anemometer",
+      "parts": [
+        "i:anemo",
+        "f:meter"
+      ],
+      "gloss": "instrument for measuring wind speed",
+      "theme": "Science"
+    },
+    {
+      "word": "photometer",
+      "parts": [
+        "i:photo",
+        "f:meter"
+      ],
+      "gloss": "instrument for measuring light intensity",
+      "theme": "Science"
+    },
+    {
+      "word": "spectrometer",
+      "parts": [
+        "i:spectro",
+        "f:meter"
+      ],
+      "gloss": "instrument for measuring properties of a spectrum",
+      "theme": "Science"
+    },
+    {
+      "word": "hydrometer",
+      "parts": [
+        "i:hydro",
+        "f:meter"
+      ],
+      "gloss": "instrument for measuring the density of liquids",
+      "theme": "Science"
+    },
+    {
+      "word": "hydrotherapy",
+      "parts": [
+        "i:hydro",
+        "f:therapy"
+      ],
+      "gloss": "treatment using water",
+      "theme": "Science"
+    },
+    {
+      "word": "psychotherapy",
+      "parts": [
+        "i:psycho",
+        "f:therapy"
+      ],
+      "gloss": "treatment of mental or emotional difficulties by psychological methods",
+      "theme": "Language and society"
+    },
+    {
+      "word": "radiotherapy",
+      "parts": [
+        "i:radio",
+        "f:therapy"
+      ],
+      "gloss": "medical treatment using radiation",
+      "theme": "Science"
+    },
+    {
+      "word": "hydrophone",
+      "parts": [
+        "i:hydro",
+        "f:phone"
+      ],
+      "gloss": "device for detecting underwater sound",
+      "theme": "Science"
+    },
+    {
+      "word": "telephone",
+      "parts": [
+        "i:tele",
+        "f:phone"
+      ],
+      "gloss": "device for transmitting speech over a distance",
+      "theme": "Science"
+    },
+    {
+      "word": "telephony",
+      "parts": [
+        "i:tele",
+        "f:phony"
+      ],
+      "gloss": "technology of transmitting voice at a distance",
+      "theme": "Science"
+    },
+    {
+      "word": "microphone",
+      "parts": [
+        "i:micro",
+        "f:phone"
+      ],
+      "gloss": "device converting sound into an electrical signal",
+      "theme": "Science"
+    },
+    {
+      "word": "astronaut",
+      "parts": [
+        "i:astro",
+        "f:naut"
+      ],
+      "gloss": "person trained to travel in space",
+      "theme": "Astronomy"
+    },
+    {
+      "word": "cosmonaut",
+      "parts": [
+        "i:cosmo",
+        "f:naut"
+      ],
+      "gloss": "space traveler, especially in a Russian space program",
+      "theme": "Astronomy"
+    },
+    {
+      "word": "xenophobia",
+      "parts": [
+        "i:xeno",
+        "f:phobia"
+      ],
+      "gloss": "fear or hostility toward foreigners or strangers",
+      "theme": "Language and society"
+    },
+    {
+      "word": "hydrophobia",
+      "parts": [
+        "i:hydro",
+        "f:phobia"
+      ],
+      "gloss": "fear of water; also a symptom associated with rabies",
+      "theme": "Science"
+    },
+    {
+      "word": "acrophobia",
+      "parts": [
+        "i:acro",
+        "f:phobia"
+      ],
+      "gloss": "fear of heights",
+      "theme": "Language and society"
+    },
+    {
+      "word": "bibliophile",
+      "parts": [
+        "i:biblio",
+        "f:phile"
+      ],
+      "gloss": "person who loves books",
+      "theme": "Language and society"
+    },
+    {
+      "word": "audiophile",
+      "parts": [
+        "i:audio",
+        "f:phile"
+      ],
+      "gloss": "enthusiast for high-quality sound reproduction",
+      "theme": "Language and society"
+    },
+    {
+      "word": "leukocyte",
+      "parts": [
+        "i:leuko",
+        "f:cyte"
+      ],
+      "gloss": "white blood cell",
+      "theme": "Science"
+    },
+    {
+      "word": "osteopathy",
+      "parts": [
+        "i:osteo",
+        "f:pathy"
+      ],
+      "gloss": "system of treatment emphasizing the body's musculoskeletal system",
+      "theme": "Science"
+    },
+    {
+      "word": "rhinoplasty",
+      "parts": [
+        "i:rhino",
+        "f:plasty"
+      ],
+      "gloss": "surgical reshaping of the nose",
+      "theme": "Science"
+    },
+    {
+      "word": "geothermal",
+      "parts": [
+        "i:geo",
+        "r:therm",
+        "s:al"
+      ],
+      "gloss": "relating to heat from within the Earth",
+      "theme": "Science"
+    },
+    {
+      "word": "aerodynamic",
+      "parts": [
+        "i:aero",
+        "r:dynamic"
+      ],
+      "gloss": "relating to how air flows around objects",
+      "theme": "Science"
+    }
+  ]
+}
