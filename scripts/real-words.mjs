@@ -57,7 +57,7 @@ async function init(){
     if(e.ctrlKey||e.altKey||e.metaKey||["INPUT","SELECT","TEXTAREA","BUTTON","A"].includes(document.activeElement?.tagName))return;
     if(!locked && /^[1-4]$/.test(e.key) && Number(e.key)<=choices.length){e.preventDefault();answer(Number(e.key)-1);}
   });
-  $("source-note").textContent=rounds.length.toLocaleString()+" curated challenges · "+lexicon.size.toLocaleString()+" reference forms from SCOWL American English (2026.02.25). This is an English spelling list, not a complete dictionary; Merriam-Webster links are for independent lookup.";
+  $("source-note").textContent=rounds.length.toLocaleString()+" curated challenges · "+lexicon.size.toLocaleString()+" reference forms from SCOWL American English standard + large (2026.02.25). This is an English spelling list, not a complete dictionary; Merriam-Webster links are for independent lookup.";
   $("load-status").hidden=true;$("game").hidden=false;newRound();
 }
 init().catch(error=>{$("load-status").className="error";$("load-status").textContent="Unable to start: "+error.message;console.error(error)});
