@@ -1490,6 +1490,12 @@
       "gloss": "nourishment, development"
     },
     {
+      "id": "r:centr",
+      "term": "centr",
+      "kind": "root / base",
+      "gloss": "center"
+    },
+    {
       "id": "r:warn",
       "term": "warn",
       "kind": "root / base",
@@ -1556,6 +1562,18 @@
       "gloss": "forms some abstract nouns (as warmth)"
     },
     {
+      "id": "i:seleno",
+      "term": "seleno",
+      "kind": "initial combining form",
+      "gloss": "moon"
+    },
+    {
+      "id": "i:somni",
+      "term": "somni",
+      "kind": "initial combining form",
+      "gloss": "sleep"
+    },
+    {
       "id": "i:peri",
       "term": "peri",
       "kind": "initial combining form",
@@ -1604,6 +1622,18 @@
       "gloss": "kidney"
     },
     {
+      "id": "f:gony",
+      "term": "gony",
+      "kind": "final combining form",
+      "gloss": "generation, origin"
+    },
+    {
+      "id": "f:loquy",
+      "term": "loquy",
+      "kind": "final combining form",
+      "gloss": "speaking"
+    },
+    {
       "id": "f:cyte",
       "term": "cyte",
       "kind": "final combining form",
@@ -1617,6 +1647,90 @@
     }
   ],
   "rounds": [
+    {
+      "word": "cosmography",
+      "parts": [
+        "i:cosmo",
+        "f:graphy"
+      ],
+      "gloss": "description and representation of the universe",
+      "theme": "Astronomy"
+    },
+    {
+      "word": "chronology",
+      "parts": [
+        "i:chrono",
+        "f:logy"
+      ],
+      "gloss": "arrangement of events according to time",
+      "theme": "Science"
+    },
+    {
+      "word": "cosmogony",
+      "parts": [
+        "i:cosmo",
+        "f:gony"
+      ],
+      "gloss": "study or account of the origin of the universe",
+      "theme": "Astronomy"
+    },
+    {
+      "word": "selenography",
+      "parts": [
+        "i:seleno",
+        "f:graphy"
+      ],
+      "gloss": "study and description of the Moon's surface",
+      "theme": "Astronomy"
+    },
+    {
+      "word": "heliocentric",
+      "parts": [
+        "i:helio",
+        "r:centr",
+        "s:ic"
+      ],
+      "gloss": "having the Sun as the center",
+      "theme": "Astronomy"
+    },
+    {
+      "word": "geocentric",
+      "parts": [
+        "i:geo",
+        "r:centr",
+        "s:ic"
+      ],
+      "gloss": "having the Earth as the center",
+      "theme": "Astronomy"
+    },
+    {
+      "word": "autobiography",
+      "parts": [
+        "i:auto",
+        "i:bio",
+        "f:graphy"
+      ],
+      "gloss": "account of one's own life",
+      "theme": "Language and society"
+    },
+    {
+      "word": "biography",
+      "parts": [
+        "i:bio",
+        "f:graphy"
+      ],
+      "gloss": "account of a person's life",
+      "theme": "Language and society"
+    },
+    {
+      "word": "somniloquy",
+      "parts": [
+        "i:somni",
+        "f:loquy"
+      ],
+      "gloss": "speaking while asleep",
+      "theme": "Science"
+    },
     {
       "word": "transport",
       "parts": [
@@ -2251,12 +2365,41 @@
       "theme": "Astronomy"
     },
     {
+      "word": "astrobiology",
+      "parts": [
+        "i:astro",
+        "i:bio",
+        "f:logy"
+      ],
+      "gloss": "study of the possibility and nature of life beyond Earth",
+      "theme": "Astronomy"
+    },
+    {
       "word": "astronomy",
       "parts": [
         "i:astro",
         "f:nomy"
       ],
       "gloss": "scientific study of celestial objects and the universe",
+      "theme": "Astronomy"
+    },
+    {
+      "word": "astrometry",
+      "parts": [
+        "i:astro",
+        "f:metry"
+      ],
+      "gloss": "measurement of positions and motions of celestial objects",
+      "theme": "Astronomy"
+    },
+    {
+      "word": "astrophotography",
+      "parts": [
+        "i:astro",
+        "i:photo",
+        "f:graphy"
+      ],
+      "gloss": "photography of astronomical objects",
       "theme": "Astronomy"
     },
     {
@@ -2395,6 +2538,15 @@
       "theme": "Science"
     },
     {
+      "word": "cryotherapy",
+      "parts": [
+        "i:cryo",
+        "f:therapy"
+      ],
+      "gloss": "medical treatment using cold",
+      "theme": "Science"
+    },
+    {
       "word": "hydrotherapy",
       "parts": [
         "i:hydro",
@@ -2476,6 +2628,15 @@
       "theme": "Astronomy"
     },
     {
+      "word": "heteromorphic",
+      "parts": [
+        "i:hetero",
+        "f:morphic"
+      ],
+      "gloss": "having different forms",
+      "theme": "Science"
+    },
+    {
       "word": "xenophobia",
       "parts": [
         "i:xeno",
@@ -2491,6 +2652,15 @@
         "f:phobia"
       ],
       "gloss": "fear of water; also a symptom associated with rabies",
+      "theme": "Science"
+    },
+    {
+      "word": "photophobia",
+      "parts": [
+        "i:photo",
+        "f:phobia"
+      ],
+      "gloss": "unusual sensitivity to light",
       "theme": "Science"
     },
     {
@@ -2521,6 +2691,15 @@
       "theme": "Language and society"
     },
     {
+      "word": "bacteriophage",
+      "parts": [
+        "i:bacterio",
+        "f:phage"
+      ],
+      "gloss": "virus that infects bacteria",
+      "theme": "Science"
+    },
+    {
       "word": "leukocyte",
       "parts": [
         "i:leuko",
@@ -2539,12 +2718,30 @@
       "theme": "Science"
     },
     {
+      "word": "neuropathy",
+      "parts": [
+        "i:neuro",
+        "f:pathy"
+      ],
+      "gloss": "disease or dysfunction of nerves",
+      "theme": "Science"
+    },
+    {
       "word": "rhinoplasty",
       "parts": [
         "i:rhino",
         "f:plasty"
       ],
       "gloss": "surgical reshaping of the nose",
+      "theme": "Science"
+    },
+    {
+      "word": "nephrectomy",
+      "parts": [
+        "i:nephr",
+        "f:ectomy"
+      ],
+      "gloss": "surgical removal of a kidney",
       "theme": "Science"
     },
     {
@@ -2565,6 +2762,15 @@
       ],
       "gloss": "relating to how air flows around objects",
       "theme": "Science"
+    },
+    {
+      "word": "noctilucent",
+      "parts": [
+        "i:nocti",
+        "r:lucent"
+      ],
+      "gloss": "shining or glowing at night",
+      "theme": "Astronomy"
     }
   ]
 }
