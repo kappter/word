@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Word Lab · Word Creator</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles-word-lab.css">
+</head>
+<body>
+  <header class="site-head">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">W</span> Word Creator</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Word Creator</a>
+      <a href="real-words.html">Real Words</a>
+      <a href="word-lab.html" aria-current="page">Word Lab</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div><h1>Word Lab.</h1><p>A little Amalgamator for language. Bring word parts into proximity, make a hypothesis, and see what emerges.</p></div>
+    </section>
+    <p id="load-status" role="status">Preparing the word-part bank…</p>
+    <section id="lab" class="lab-layout" hidden aria-label="Word Lab">
+      <aside class="bank panel" aria-label="Word parts bank">
+        <div class="bank-head">
+          <h2>The Bank</h2>
+          <div class="stack">
+            <label><span class="form-label">Search word parts</span><input id="search" type="search" placeholder="Try heat, -logy, astro…" autocomplete="off"></label>
+            <label><span class="form-label">Classification</span><select id="kind"><option value="all">All classifications</option></select></label>
+          </div>
+          <p id="bank-count" class="caption" style="margin-top:10px"></p><p class="caption">Curated linguistic elements and your own additions; not a complete dictionary inventory.</p>
+        </div>
+        <div class="bank-list" id="bank-list" role="region" aria-label="Available word parts" tabindex="0"></div>
+        <div class="bank-footer">
+          <details>
+            <summary>+ Add a custom word part</summary>
+            <form id="custom-form">
+              <label><span class="form-label">Element (letters only)</span><input id="custom-term" required maxlength="24" placeholder="e.g. ville"></label>
+              <label><span class="form-label">Classification</span><select id="custom-kind" required style="width:100%"></select></label>
+              <label><span class="form-label">Your meaning or association</span><input id="custom-gloss" required maxlength="150" placeholder="e.g. imaginary place"></label>
+              <button class="btn ghost" type="submit">Add to my bank</button>
+              <p id="custom-message" class="caption" role="status"></p>
+            </form>
+          </details>
+        </div>
+      </aside>
+      <div class="workspace">
+        <section class="lab-stage" id="encounter" aria-label="Construct a word">
+          <div><h2>The Encounter</h2><p class="muted">Add up to eight elements. Explore order, accretion and possible meaning.</p></div>
+          <div class="stage-actions">
+            <button class="btn small" id="random" type="button">Random encounter</button>
+            <button class="btn small" id="shuffle" type="button">Shuffle order</button>
+            <button class="btn small" id="clear" type="button">Clear</button>
+            <button class="btn small" id="undo" type="button" disabled>Undo parts change</button>
+          </div>
+          <div id="constituents" class="constituents"></div>
+          <div class="assembly">
+            <p class="muted">Literal assembly</p>
+            <p id="assembly" class="output">—</p>
+            <label class="form-label" for="spelling">Proposed spelling (edit when a spelling change is needed)</label>
+            <input id="spelling" maxlength="60" spellcheck="false" autocomplete="off" placeholder="Your proposed word">
+            <p class="caption">The same order of elements is preserved in your discovery's lineage.</p>
+          </div>
+        </section>
+        <section class="panel pad stack" aria-label="Hypothesis and research">
+          <h2>Moment of conception</h2>
+          <label><span class="form-label">What might this word mean?</span><textarea id="meaning" maxlength="500" placeholder="Give your construction a meaning before checking whether it is listed."></textarea></label>
+          <div class="fields">
+            <label><span class="form-label">Your hypothesis</span><select id="hypothesis"><option value="">Not decided</option><option value="listed">Probably an existing word</option><option value="unlisted">Probably a new construction</option><option value="unsure">Unsure</option></select></label>
+            <label><span class="form-label">Context / observation</span><input id="context" maxlength="180" placeholder="e.g. astronomy, walking, teaching"></label>
+          </div>
+          <div class="row">
+            <button class="btn" id="check" type="button">Reveal lexicon result</button>
+            <button class="btn ghost" id="save" type="button">Save discovery</button>
+          </div>
+          <div id="result" class="result" hidden aria-live="polite"></div>
+          <p class="caption" id="save-status" role="status"></p>
+          <p class="caption">A reference-list match is evidence of a listed spelling. An unlisted spelling may already exist in a specialty or another dictionary; investigate before calling it a new word.</p>
+        </section>
+        <section class="panel pad" aria-label="Saved discoveries">
+          <div class="history-head"><h2>My discoveries</h2><div class="row"><button class="btn subtle small" id="export" type="button">Export JSON</button><button class="btn subtle small" id="import" type="button">Import JSON</button><input type="file" id="import-file" accept=".json,application/json" hidden></div></div>
+          <p class="caption" style="margin-top:5px">Local to this browser. Record your ordered parts, hypothesis, notes and lexicon result.</p>
+          <p class="caption" id="import-status" role="status"></p><div id="history" class="history-items"></div>
+        </section>
+      </div>
+    </section>
+  </main>
+  <footer>© 2026 Ken Kapptie · Educational use · <a href="data/SCOWL-Copyright.txt">SCOWL license and acknowledgements</a> · <a href="https://github.com/kappter/word">Project source</a></footer>
+  <script type="module" src="scripts/word-lab.mjs"></script>
+</body></html>
