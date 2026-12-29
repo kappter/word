@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Real Words · Word Creator</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles-word-lab.css">
+</head>
+<body>
+  <header class="site-head">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">W</span> Word Creator</a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Word Creator</a>
+      <a href="real-words.html" aria-current="page">Real Words</a>
+      <a href="word-lab.html">Word Lab</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div><h1>Real Words.</h1><p>One word is in our English reference list. The others are constructions made from real word parts. Which one would you trust?</p></div>
+    </section>
+    <p id="load-status" role="status">Loading the word bank and English reference list…</p>
+    <section id="game" hidden aria-label="Real Words game">
+      <div class="controls">
+        <div><label class="form-label" for="theme">Theme</label><select id="theme"><option value="all">All themes</option></select></div>
+        <div><label class="form-label" for="difficulty">Options per round</label><select id="difficulty"><option value="2">Two choices</option><option value="4">Four choices</option></select></div>
+        <button id="reset" class="btn subtle" type="button">Reset score</button>
+      </div>
+      <div class="statusline">
+        <div class="stats"><div><strong id="score">0 / 0</strong>Correct</div><div><strong id="streak">0</strong>Streak</div><div><strong id="round-number">1</strong>Round</div></div>
+      </div>
+      <div class="game-stage">
+        <h2>Choose the real word.</h2>
+        <p class="muted">Trust your intuition. We'll reveal the word parts after your choice.</p>
+        <div id="choices" class="choices" aria-label="Word choices"></div>
+      </div>
+      <section id="feedback" class="feedback" hidden aria-live="polite">
+        <h3 id="feedback-title"></h3>
+        <p id="feedback-definition"></p>
+        <div id="analysis" class="word-analysis" aria-label="Word-part analysis"></div>
+        <div class="feedback-actions">
+          <div class="row"><a id="dictionary-link" target="_blank" rel="noopener noreferrer">Dictionary lookup</a><a id="explore" class="btn ghost" href="word-lab.html">Explore in Word Lab</a></div>
+          <button id="next" type="button" class="btn">Next round →</button>
+        </div>
+        <p class="muted" id="other-note" style="margin-top:12px"></p>
+      </section>
+      <p class="caption" id="source-note" style="margin-top:18px"></p>
+    </section>
+  </main>
+  <footer>© 2026 Ken Kapptie · Educational use · <a href="data/SCOWL-Copyright.txt">SCOWL license and acknowledgements</a> · <a href="https://github.com/kappter/word">Project source</a></footer>
+  <script type="module" src="scripts/real-words.mjs"></script>
+</body></html>
