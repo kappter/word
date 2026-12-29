@@ -46,12 +46,13 @@ export function createChoices(round, bank, lexicon, count = 2, random = Math.ran
   return shuffled([{word: round.word, parts: round.parts, listed:true}, ...wrong], random);
 }
 export async function loadResources() {
-  const [bank, words] = await Promise.all([
+  const [bank, words, extra] = await Promise.all([
     fetch(new URL("../data/word-lab-bank.json", import.meta.url)),
-    fetch(new URL("../data/scowl-us.txt", import.meta.url))
+    fetch(new URL("../data/scowl-us.txt", import.meta.url)),
+    fetch(new URL("../data/scowl-us-large-extra.txt", import.meta.url))
   ]);
-  if (!bank.ok || !words.ok) throw Error("Word resources could not be loaded.");
-  const data = await bank.json(), lexicon = parseLexicon(await words.text());
+  if (!bank.ok || !words.ok || !extra.ok) throw Error("Word resources could not be loaded.");
+  const data = await bank.json(), lexicon = parseLexicon((await words.text()) + "\n" + (await extra.text()));
   const byId = new Map(data.parts.map(p => [p.id,p]));
   // Fail closed if the game bank and reference list ever drift apart.
   const rounds = data.rounds.filter(r => r.parts.every(id => byId.has(id)) &&
