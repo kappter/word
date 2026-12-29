@@ -3,10 +3,10 @@ import assert from "node:assert/strict";
 import {readFileSync} from "node:fs";
 import {parseLexicon,assemble,createChoices,checkWord,labelPart} from "../scripts/morph-engine.mjs";
 const data=JSON.parse(readFileSync(new URL("../data/word-lab-bank.json",import.meta.url),"utf8"));
-const lexicon=parseLexicon(readFileSync(new URL("../data/scowl-us.txt",import.meta.url),"utf8"));
+const lexicon=parseLexicon(readFileSync(new URL("../data/scowl-us.txt",import.meta.url),"utf8")+"\n"+readFileSync(new URL("../data/scowl-us-large-extra.txt",import.meta.url),"utf8"));
 const byId=new Map(data.parts.map(p=>[p.id,p]));
 test("reference and curated bank contain unique valid records",()=>{
-  assert.equal(lexicon.size,79317);
+  assert.equal(lexicon.size,126738);
   assert.equal(data.parts.length,byId.size);
   assert.equal(data.rounds.length,new Set(data.rounds.map(r=>r.word)).size);
   assert.ok(data.rounds.length>=100);
@@ -32,6 +32,7 @@ test("all curated records generate exactly one listed choice at both difficultie
 });
 test("unknown spellings are unlisted, not assumed real and unsupported punctuation stays distinct",()=>{
   assert.equal(checkWord(" Astronomy ",lexicon),"listed");
+  assert.equal(checkWord("cosmography",lexicon),"listed");
   assert.equal(checkWord("astro- nomy",lexicon),"unsupported");
   assert.equal(checkWord("xqxzzyx",lexicon),"unlisted");
   assert.equal(checkWord("a",lexicon),"unsupported");
